@@ -33,28 +33,28 @@ graph LR
         X["TEDitor architecture"] --> A[" Nukepad (main)"]
     end
 
-    subgraph UI ["🎨 User Interface"]
-        A --> B["🖼️ Intro Screen"]
-        A --> G["📁 Opened Projects Tree"]
-        A --> D["🌳 File Tree (lazy loaded)"]
+    subgraph UI ["User Interface"]
+        A --> B["Intro Screen"]
+        A --> G["Opened Projects Tree"]
+        A --> D["File Tree (lazy loaded)"]
     end
 
-    subgraph Editor ["📝 Editing Power"]
-        A --> C["📝 Editor – RSyntaxTextArea"]
-        C --> K["🎨 Theme Manager"]
-        C --> L["🔡 Combined Provider"]
-        C --> M["🔢 Line Number Panel"]
-        C --> N["🐛 Live Error Parser"]
+    subgraph Editor ["Editing Power"]
+        A --> C["Editor – RSyntaxTextArea"]
+        C --> K["Theme Manager"]
+        C --> L["Combined Provider"]
+        C --> M["Line Number Panel"]
+        C --> N["Live Error Parser"]
     end
 
-    subgraph Tools ["🛠️ Integrated Tools"]
-        A --> E["🔍 Search Panel"]
-        A --> F["🗂️ Categories Panel"]
-        A --> H["⎇ Git Panel"]
-        H --> O["🔧 Git Runner"]
-        A --> I["💻 Interactive Terminal"]
-        I --> P["🐚 Shell Process"]
-        A --> J["⚠️ Problems Panel"]
+    subgraph Tools ["Integrated Tools"]
+        A --> E["Search Panel"]
+        A --> F["Categories Panel"]
+        A --> H["Git Panel"]
+        H --> O["Git Runner"]
+        A --> I["Interactive Terminal"]
+        I --> P["Shell Process"]
+        A --> J["Problems Panel"]
     end
 ```
 
@@ -173,7 +173,7 @@ graph LR
 
 ##  Features
 
-### ✍︎ Editor
+### Editor
 | Feature | Details |
 |---|---|
 | **Tabbed Editing** | Multi-tab editor with scrollable tab bar — open as many files as you need, close them with the ✕ button |
@@ -184,7 +184,7 @@ graph LR
 | **Live Error Parsing** | Inline error/warning annotations while you type — detected from compiler output |
 | **Anti-Aliased Rendering** | Smooth, crisp text rendering for long editing sessions |
 
-### 🗁 File Management
+### File Management
 | Feature | Details |
 |---|---|
 | **File Tree** | Lazy-loaded file system tree rooted at your home directory with file/folder icons |
@@ -195,7 +195,7 @@ graph LR
 | **Drag & Drop** | Drop files directly onto the editor, tab bar, or scroll pane to open them |
 | **Save / Print** | Save and print the current document |
 
-### 🔍︎ Sidebar & Navigation
+### Sidebar & Navigation
 | Feature | Details |
 |---|---|
 | **Categories Panel** | Organize files into custom named groups; persisted across sessions in `~/.nukepad_categories.cfg` |
@@ -213,7 +213,7 @@ graph LR
 | **Run Support** | Run Java, Python (`python3`), JavaScript/TypeScript/JSX/TSX (`node`), and compiled C/C++ binaries |
 | **Terminal Toggle** | Show/hide the terminal with a dedicated Menu Bar button |
 
-### ⎇ Git Integration
+### Git Integration
 | Feature | Details |
 |---|---|
 | **Git Panel** | Dedicated sidebar panel showing current branch and changed files (`git status --short`) |
@@ -224,7 +224,7 @@ graph LR
 | **Remote Management** | Add remote origin, set remote URL, push to origin |
 | **Context-Aware** | Git commands target the currently active project directory automatically |
 
-### 🖌️ Themes & Appearance
+### Themes & Appearance
 | Feature | Details |
 |---|---|
 | **Dark Theme** | FlatDarcula with Monokai syntax theme for a rich dark coding experience |
@@ -281,7 +281,7 @@ graph LR
 
 
 
-## ℹ️ Additional Info
+## Additional Info
 
 - Built on top of the existing **TEDitor** architecture — parts of pre-alpha code are still present.
 - Currently, the only contributor is me, and since i've migrated this project to gitlab (which has no discussins tab whatsoever), contributions are suspended for the time being
@@ -291,6 +291,6 @@ graph LR
 
 <div align="center">
 
-Engineered by [@alexandru-andoni](https://gitlab.com/alexandru-andoni)
+Engineered by [@alex5ad](https://gitlab.com/alexandru-andoni)
 
 </div>
